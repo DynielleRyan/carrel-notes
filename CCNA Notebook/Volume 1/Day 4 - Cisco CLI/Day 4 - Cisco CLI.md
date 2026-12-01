@@ -6,7 +6,7 @@
  - hostname
 
 
-Cisco IOS devices makes use of two different text files that stores the device's configuration: running-config and startup-config.s
+Cisco IOS devices makes use of two different text files that stores the device's configuration: running-config and startup-config. 
 
 - View each configuration file (show running-config), (show startup-config)
 
