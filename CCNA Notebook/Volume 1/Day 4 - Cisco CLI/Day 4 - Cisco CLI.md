@@ -28,5 +28,8 @@ Factory-default - refers to the original state of the device as it is sent from 
 [[Acing the CCNA Exam  1 - Volume 1 Fundamentals and Protocols - Jeremy McDowell.pdf#page=131|p. 131]] 
 ![[Pasted image 20261127214857.webp]]
 ![[Pasted image 20261127205718.png]]
+**Configuring the enable Password**
+- enable password
+- enable secret
 
  
