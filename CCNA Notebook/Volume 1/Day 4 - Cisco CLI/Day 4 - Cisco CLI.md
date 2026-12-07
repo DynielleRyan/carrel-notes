@@ -3,7 +3,7 @@
 - User Exec Mode  indicated by a > 
 - Privileged Exec Mode Indicated by a # (en/enable)
 - Global Configuration mode Indicated by a (config) # (configure terminal/ con f)
- - hostname
+ - hostname/s
 
 
 Cisco IOS devices makes use of two different text files that stores the device's configuration: running-config and startup-config. 
