@@ -1,0 +1,31 @@
+{
+ "app": "carrel-paper-notebook",
+ "version": 1,
+ "id": "azRIucN-4vGL_dny",
+ "title": "Pia Notebook",
+ "paper": "dots",
+ "createdAt": 1797180026659,
+ "updatedAt": 1797180183770,
+ "pages": [
+  {
+   "id": "BIuD9bHVMu2ZZLNW",
+   "updated": 1797180183770,
+   "data": {
+    "strokes": [
+     {
+      "id": "5ezsgtyhcxz",
+      "t": "pen",
+      "c": "#1f2430",
+      "w": 3,
+      "p": [
+       [
+        364.4,
+        448.4
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
